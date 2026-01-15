@@ -243,17 +243,11 @@ The system implements JWT (JSON Web Token) based authentication for secure acces
 
 ### 7.1 API Testing Screenshots
 - Login endpoint testing
-- 
-- Book CRUD operations
-- Member management
-- Borrowing/returning operations
+- ![img_1.png](img_1.png)
+- ![img.png](img.png)
 
 ### 7.2 Database Tables Screenshots
-- Admin table
-- Librarian table
-- Member table
-- Book table
-- Borrowing table
+-![img_2.png](img_2.png)
 
 ---
 
